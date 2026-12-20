@@ -1,0 +1,13 @@
+{
+  "description": "Guided PDF form fill-and-sign flow for regulated client forms (W-8BEN pattern): validation, audit hash chain, expiry tracking",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "name": "w8ben-digital-form-flow",
+  "scripts": {
+    "test": "node --test 'tests/**/*.test.ts'",
+    "demo": "node src/demo.ts"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
